@@ -1,13 +1,13 @@
 {
   "contract_version": "1",
   "emitted_by": "equity-defense-dashboard",
-  "emitted_at": "2026-12-31T07:30:49+00:00",
+  "emitted_at": "2027-01-01T07:44:36+00:00",
   "signals": {
     "equity_defense_composite": {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "state": "NEUTRAL",
-      "value": 0,
-      "zone": "Blowup 0 vs 115 · BELOW 200d · canary 2/2 · 12m positive · BELOW 10M SMA · VIX quiet 0.8797",
+      "value": 1,
+      "zone": "Blowup 0 vs 115 · BELOW 200d · canary 2/2 · 12m positive · BELOW 10M SMA · VIX quiet 0.8934",
       "role": "risk-state",
       "horizon": "weeks-months",
       "evidence_grade": "adopted-gate",
